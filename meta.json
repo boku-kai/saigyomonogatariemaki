@@ -1,0 +1,31 @@
+{
+ "id": "w295",
+ "repo": "saigyomonogatariemaki",
+ "repository": "https://github.com/boku-kai/saigyomonogatariemaki",
+ "title": "西行物語絵巻",
+ "writer": "烏丸光広",
+ "script": "",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Tawaraya_Sotatsu;_Calligraphy_by_Karasumaru_Mitsuhiro_-_PAINTING_AND_CALLIGRAPHY_ON_THE_LIFE_OF_PRIEST_SAIGYO_-_Google_Art_Project.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tawaraya_Sotatsu%3B_Calligraphy_by_Karasumaru_Mitsuhiro_-_PAINTING_AND_CALLIGRAPHY_ON_THE_LIFE_OF_PRIEST_SAIGYO_-_Google_Art_Project.jpg",
+   "width": 4001,
+   "height": 1359,
+   "license": "Public domain",
+   "artist": "Tawaraya Sotatsu; Calligraphy by Karasumaru Mitsuhiro",
+   "credit": "hAE8w6eQVcbj6g at Google Cultural Institute, zoom level maximum",
+   "description": "",
+   "date": "1630date QS:P571,+1630-00-00T00:00:00Z/9"
+  }
+ ],
+ "books": []
+}
